@@ -1,0 +1,16 @@
+{% extends "base_layout.html" %}
+
+{% block title %}Feedback Form{% endblock %}
+
+{% block content %}
+<h2>Send us a Feedback</h2>
+<form action="/feedback" method="post">
+    <label for="username">Name : </label>
+    <input type="text" name="username" placeholder="Enter Username"><br><br>
+
+    <label for="message">Message : </label>
+    <input type="text" name="message" placeholder="Enter Message"><br><br>
+
+    <input type="submit" value="Submit Feedback">
+</form>
+{% endblock %}

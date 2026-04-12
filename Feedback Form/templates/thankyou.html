@@ -1,0 +1,10 @@
+{% extends "base_layout.html" %}
+
+{% block title %}Feedback Form{% endblock %}
+
+{% block content %}
+<h2>Thank You {{ user }}</h2>
+<p> For your Feedback</p>
+<blockquote>{{ message }}</blockquote>
+<a href="/feedback">Feedback Form</a>
+{% endblock %}
